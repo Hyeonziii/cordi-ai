@@ -1,0 +1,8 @@
+streamlit
+langchain-core
+langchain-openai
+tiktoken
+python-dotenv
+bs4
+requests
+openai
